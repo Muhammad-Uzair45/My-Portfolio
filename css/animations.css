@@ -1,0 +1,3 @@
+/* GSAP handles the main entrance and scroll reveals. These CSS effects are lightweight fallbacks. */
+.reveal{opacity:1;transform:none}
+.skill-card,.project-card,.stat-card,.learning-item{will-change:transform}
